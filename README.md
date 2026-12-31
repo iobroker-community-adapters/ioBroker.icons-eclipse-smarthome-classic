@@ -44,7 +44,7 @@ To the Eclipse Foundation for creating the icons
 EPL
 
 
-Copyright (c) 2026 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
+Copyright (c) 2026-2027 iobroker-community-adapters <iobroker-community-adapters@gmx.de>  
 Copyright (c) 2023 jogibear9988 <jochen.kuehner@gmx.de>
 
 This program and the accompanying materials
